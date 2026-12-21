@@ -15,7 +15,7 @@ export const PROFILE = {
   educationBadge: 'IES University • CGPA 8.25',
   availability: 'Open to Internships & Full-Stack Roles • B.Tech CSE (2027)',
   summary:
-    'Final-year B.Tech Computer Science student (8.25 CGPA) specializing in full-stack web development with the MERN stack (MongoDB, Express.js, React.js, Node.js) and Redux Toolkit. Proven ability to architect MVC-based backend systems, engineer secure RESTful APIs with JWT/OTP authentication and RBAC, and integrate Large Language Models (LLMs) into scalable web applications.',
+    'Final-year B.Tech Computer Science student (8.25 CGPA, Class of 2027) building full-stack web applications with the MERN stack (MongoDB, Express.js, React.js, Node.js) and Redux Toolkit. Hands-on experience designing MVC-structured backends, secure RESTful APIs with JWT/OTP authentication and RBAC, and integrating LLMs via the OpenAI API, backed by strong fundamentals in Java, DSA, OOP, DBMS, and SQL.',
   stats: [
     { value: 'MERN', label: 'Primary Stack' },
     { value: '8.25', label: 'B.Tech CGPA' },
