@@ -1,5 +1,7 @@
 # Rishabh Malviya — Developer Portfolio
 
+**Live Site:** https://portfolio-ebon-eight-19.vercel.app
+
 Job-ready personal portfolio built with **React 19**, **Vite**, **Tailwind CSS v4**, and **Lucide React**.
 
 ## Quick Links Configuration
