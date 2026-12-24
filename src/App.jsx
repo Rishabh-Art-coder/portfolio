@@ -49,7 +49,7 @@ export default function App() {
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.04, rootMargin: '0px 0px -24px 0px' }
     );
     revealNodes.forEach((node) => revealObserver.observe(node));
 
