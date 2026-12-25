@@ -43,7 +43,7 @@ export default function Navbar({ theme, onToggleTheme, activeSection }) {
       <header className="site-header" id="site-header">
         <div
           className="scroll-progress"
-          style={{ width: `${scrollProgress}%` }}
+          style={{ transform: `scaleX(${scrollProgress / 100})` }}
           aria-hidden="true"
         />
         <div className="container header-inner">

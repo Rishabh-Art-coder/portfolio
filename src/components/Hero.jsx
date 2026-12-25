@@ -57,9 +57,6 @@ export default function Hero() {
               <Download aria-hidden="true" />
               <span>Download Resume</span>
             </a>
-            <a href="#contact" className="btn btn-outline">
-              Get in Touch
-            </a>
           </div>
 
           <div className="social-row">
@@ -68,31 +65,42 @@ export default function Hero() {
               target="_blank"
               rel="noopener noreferrer"
               className="social-pill"
+              aria-label={`GitHub profile: ${PROFILE.githubHandle}`}
+              title={PROFILE.githubHandle}
             >
               <Github aria-hidden="true" />
-              <span>{PROFILE.githubHandle}</span>
+              <span>GitHub</span>
             </a>
             <a
               href={PROFILE.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="social-pill"
+              aria-label={`LinkedIn profile: ${PROFILE.linkedinHandle}`}
+              title={PROFILE.linkedinHandle}
             >
               <Linkedin aria-hidden="true" />
-              <span>{PROFILE.linkedinHandle}</span>
+              <span>LinkedIn</span>
             </a>
             <a
               href={PROFILE.leetcodeUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="social-pill"
+              aria-label={`LeetCode profile: ${PROFILE.leetcodeHandle}`}
+              title={PROFILE.leetcodeHandle}
             >
               <Code2 aria-hidden="true" />
-              <span>{PROFILE.leetcodeHandle}</span>
+              <span>LeetCode</span>
             </a>
-            <a href={`mailto:${PROFILE.email}`} className="social-pill">
+            <a
+              href={`mailto:${PROFILE.email}`}
+              className="social-pill"
+              aria-label={`Email: ${PROFILE.email}`}
+              title={PROFILE.email}
+            >
               <Mail aria-hidden="true" />
-              <span>{PROFILE.email}</span>
+              <span>Email</span>
             </a>
           </div>
         </div>
