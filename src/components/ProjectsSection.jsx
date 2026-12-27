@@ -56,7 +56,7 @@ function ProjectPreview({ project }) {
             <Home />
             <div>
               <strong>Stay Listings</strong>
-              <span>Mongoose CRUD + EJS</span>
+              <span>React.js &amp; PostgreSQL</span>
             </div>
           </div>
           <div className="preview-mini-card accent-cyan">

@@ -15,7 +15,7 @@ export const PROFILE = {
   educationBadge: 'IES University • CGPA 8.25',
   availability: 'Open to Internships & Full-Stack Roles • B.Tech CSE (2027)',
   summary:
-    'Final-year B.Tech Computer Science student (8.25 CGPA, Class of 2027) building full-stack web applications with the MERN stack (MongoDB, Express.js, React.js, Node.js) and Redux Toolkit. Hands-on experience designing MVC-structured backends, secure RESTful APIs with JWT/OTP authentication and RBAC, and integrating LLMs via the OpenAI API, backed by strong fundamentals in Java, DSA, OOP, DBMS, and SQL.',
+    'Final-year B.Tech CSE student (8.25 CGPA) with hands-on experience building end-to-end MERN applications focused on clean architecture, secure authentication, and practical AI integration. Skilled in RESTful API design, database modeling, and analytical problem-solving, with strong ownership from concept to live deployment. Highly adaptable with proven team-leading and communication skills, looking to contribute as a Full-Stack or Software Developer in a collaborative engineering team.',
   stats: [
     { value: 'MERN', label: 'Primary Stack' },
     { value: '8.25', label: 'B.Tech CGPA' },
@@ -47,9 +47,9 @@ export const ENGINEERING_PILLARS = [
   },
   {
     id: 'llm',
-    title: 'LLM & OpenAI Integration',
+    title: 'AI & LLM Integration',
     description:
-      'Integrating Large Language Models via OpenAI APIs and structured prompt engineering to deliver context-aware product assistance and recommendations.'
+      'Integrating AI and Large Language Models with structured prompt engineering to deliver context-aware product assistance and recommendations.'
   },
   {
     id: 'cs',
@@ -74,7 +74,7 @@ export const SKILL_GROUPS = [
     category: 'languages',
     tag: 'Languages',
     title: 'Core Programming',
-    items: ['Java', 'JavaScript (ES6+)', 'SQL']
+    items: ['Java', 'JavaScript (ES6+)', 'SQL', 'Python (Basics)']
   },
   {
     id: 'cs-concepts',
@@ -88,7 +88,7 @@ export const SKILL_GROUPS = [
     category: 'frontend',
     tag: 'Frontend',
     title: 'UI & State Management',
-    items: ['React.js', 'Redux Toolkit', 'Tailwind CSS', 'EJS', 'HTML5', 'CSS3']
+    items: ['React.js', 'Redux Toolkit', 'Tailwind CSS', 'HTML5', 'CSS3', 'Responsive UI', 'State Management']
   },
   {
     id: 'backend-api',
@@ -99,7 +99,9 @@ export const SKILL_GROUPS = [
       'Node.js',
       'Express.js',
       'RESTful APIs',
+      'CRUD Operations',
       'MVC Architecture',
+      'Middleware',
       'JWT Authentication',
       'Session Management',
       'OTP Verification',
@@ -111,14 +113,14 @@ export const SKILL_GROUPS = [
     category: 'backend',
     tag: 'Database',
     title: 'Data Modeling',
-    items: ['MongoDB', 'Mongoose', 'Schema Design', 'CRUD Operations']
+    items: ['MongoDB', 'Mongoose', 'PostgreSQL', 'Schema Design', 'CRUD Operations']
   },
   {
     id: 'tools-cloud',
     category: 'tools',
     tag: 'Tools & Deployment',
     title: 'Workflow, Cloud & AI',
-    items: ['Git', 'GitHub', 'VS Code', 'Vercel', 'Render', 'OpenAI API', 'Responsive Design', 'Debugging']
+    items: ['Git', 'GitHub', 'Version Control', 'Vercel', 'Render', 'AI Integration', 'LLM Prompting', 'Debugging']
   },
   {
     id: 'soft-skills',
@@ -150,11 +152,11 @@ export const PROJECTS = [
     description:
       'Scalable full-stack e-commerce web application built on the MERN stack (MongoDB, Express.js, React.js, Node.js) with centralized Redux Toolkit state management, JWT-protected APIs, and LLM-powered product assistance.',
     highlights: [
-      'Designed and integrated RESTful APIs for product discovery, shopping cart operations, and persistent MongoDB data storage.',
-      'Integrated LLM-powered product assistance via structured prompt engineering to deliver context-aware recommendations.',
-      'Implemented centralized Redux Toolkit state management and protected private routes using JWT-based authentication.'
+      'Developed RESTful APIs with Node.js and Express.js backed by MongoDB to handle catalog retrieval, cart persistence, and authenticated user actions.',
+      'Centralized application state with Redux Toolkit and enforced protected routing and API access through JWT authentication middleware.',
+      'Embedded an AI-powered shopping assistant using structured LLM prompting to surface relevant, context-aware product recommendations.'
     ],
-    stack: ['React.js', 'Redux Toolkit', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'OpenAI API'],
+    stack: ['React.js', 'Redux Toolkit', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'AI Integration'],
     architectureModal: {
       eyebrow: 'Full Stack MERN + LLM E-Commerce',
       summary:
@@ -172,7 +174,7 @@ export const PROJECTS = [
         'Express.js',
         'MongoDB',
         'JWT Authentication',
-        'LLM / OpenAI API'
+        'AI Integration / LLMs'
       ]
     }
   },
@@ -190,29 +192,28 @@ export const PROJECTS = [
     repoUrl: '', // Paste exact PrimeStay GitHub repository URL here if you want a direct repo link
     displayDomain: 'prime-stay-bkqk.vercel.app',
     description:
-      'Full-stack stay and host management platform engineered with strict Model-View-Controller (MVC) separation across routes, controllers, Mongoose models, and EJS views for clean maintainability and backend scalability.',
+      'Full-stack stay and host management platform engineered with strict Model-View-Controller (MVC) separation across routes, controllers, PostgreSQL models, and React.js components for clean maintainability and backend scalability.',
     highlights: [
-      'Engineered RESTful CRUD APIs and multi-step authentication workflows with session management and OTP verification.',
-      'Designed optimized MongoDB schemas with Mongoose for property listings, user profiles, and host workflows.',
-      'Integrated Role-Based Access Control (RBAC) middleware to enforce clean permission boundaries between guests and hosts.'
+      'Built RESTful CRUD APIs and structured PostgreSQL schemas supporting property listings, user accounts, and relational host management operations.',
+      'Implemented multi-step authentication combining server-side session handling with OTP verification to safeguard account access.',
+      'Enforced Role-Based Access Control (RBAC) middleware to isolate guest and host permissions across protected platform routes.'
     ],
-    stack: ['Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'EJS', 'Tailwind CSS', 'OTP & RBAC'],
+    stack: ['Node.js', 'Express.js', 'React.js', 'PostgreSQL', 'Tailwind CSS', 'OTP & RBAC'],
     architectureModal: {
       eyebrow: 'Strict MVC Architecture + RBAC Platform',
       summary:
         'Full-stack PrimeStay web application engineered around strict Model-View-Controller (MVC) separation for backend scalability, secure authentication workflows, and production-ready user and host management.',
       points: [
-        'Strict MVC code separation across Node.js, Express.js routes/controllers, Mongoose models, and EJS server-rendered views styled with Tailwind CSS.',
-        'High-performance REST APIs supporting streamlined CRUD operations and structured MongoDB schemas.',
+        'Strict MVC code separation across Node.js, Express.js routes/controllers, PostgreSQL models, and React.js components styled with Tailwind CSS.',
+        'High-performance REST APIs supporting streamlined CRUD operations with structured PostgreSQL schemas.',
         'Multi-step authentication workflows featuring server-side session management and OTP verification.',
         'Role-based access control (RBAC) enforcing clean permission boundaries between guests and hosts.'
       ],
       stack: [
         'Node.js',
         'Express.js',
-        'MongoDB',
-        'Mongoose',
-        'EJS',
+        'React.js',
+        'PostgreSQL',
         'Tailwind CSS',
         'MVC Architecture',
         'OTP Verification',
@@ -247,7 +248,7 @@ export const CERTIFICATIONS = [
   { title: 'Java Certified', issuer: 'HackerRank', tag: 'Core Java' },
   { title: 'Node.js Developer', issuer: 'Simplilearn', tag: 'Backend' },
   { title: 'Cybersecurity Bootcamp', issuer: 'ISEA - MANIT', tag: 'Security' },
-  { title: 'React Development', issuer: 'Course Certification', tag: 'React.js' }
+  { title: 'React Development', issuer: 'WsCube Tech', tag: 'React.js' }
 ];
 
 export const WORKSHOPS = [

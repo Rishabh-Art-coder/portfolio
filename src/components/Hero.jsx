@@ -154,7 +154,7 @@ export default function Hero() {
                 {`],\n  `}
                 <span className="key">&quot;aiIntegration&quot;</span>
                 {`: `}
-                <span className="str">&quot;OpenAI & LLM Prompting&quot;</span>
+                <span className="str">&quot;AI Integration & LLM Prompting&quot;</span>
                 {`,\n  `}
                 <span className="key">&quot;education&quot;</span>
                 {`: {\n    `}

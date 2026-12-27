@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rishabh Malviya - MERN Stack / Full-Stack Developer Resume</title>
+  <title>Rishabh Malviya - Full-Stack / MERN Stack Developer Resume</title>
   <style>
     @page {
       size: A4;
-      margin: 0.45in 0.5in;
+      margin: 0.44in 0.5in;
     }
 
     * {
@@ -17,17 +17,17 @@
     }
 
     body {
-      font-family: "Calibri", "Segoe UI", Arial, Helvetica, sans-serif;
-      font-size: 10.2pt;
-      line-height: 1.36;
-      color: #1a1a1a;
+      font-family: "Segoe UI", "Calibri", Arial, Helvetica, sans-serif;
+      font-size: 9.6pt;
+      line-height: 1.4;
+      color: #1e293b;
       background: #ffffff;
       max-width: 8.27in;
       margin: 0 auto;
     }
 
     a {
-      color: #114b8b;
+      color: #0f4c81;
       text-decoration: none;
     }
 
@@ -38,81 +38,99 @@
     /* Header */
     .header {
       text-align: center;
-      margin-bottom: 10px;
-      padding-bottom: 8px;
-      border-bottom: 1.5px solid #1f2937;
+      padding-bottom: 10px;
+      border-bottom: 1.8px solid #0f172a;
     }
 
     .name {
-      font-size: 20pt;
+      font-size: 21pt;
       font-weight: 700;
-      letter-spacing: 0.8px;
-      color: #111827;
+      letter-spacing: 1.6px;
+      color: #0f172a;
       text-transform: uppercase;
-      line-height: 1.15;
+      line-height: 1.1;
     }
 
     .headline {
-      font-size: 11pt;
+      font-size: 10.5pt;
       font-weight: 600;
-      color: #1f2937;
+      letter-spacing: 0.4px;
+      color: #0f4c81;
+      margin-top: 3px;
+    }
+
+    .contact-row {
+      font-size: 8.8pt;
+      color: #334155;
+      margin-top: 5px;
+      line-height: 1.35;
+    }
+
+    .contact-row.links {
+      font-size: 8.5pt;
       margin-top: 2px;
+      white-space: nowrap;
     }
 
-    .contact-line {
-      font-size: 9.5pt;
-      color: #374151;
-      margin-top: 4px;
+    .sep {
+      margin: 0 7px;
+      color: #94a3b8;
     }
 
-    .contact-line span.sep {
-      margin: 0 6px;
-      color: #6b7280;
-    }
-
-    /* Section Headings */
+    /* Sections */
     .section {
-      margin-top: 10px;
+      margin-top: 13px;
     }
 
     .section-title {
-      font-size: 10.8pt;
+      font-size: 9.4pt;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
-      color: #111827;
-      border-bottom: 1px solid #9ca3af;
-      padding-bottom: 2px;
-      margin-bottom: 6px;
+      letter-spacing: 1.2px;
+      color: #0f4c81;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 3px;
+      margin-bottom: 7px;
     }
 
     /* Summary */
     .summary-text {
-      font-size: 9.9pt;
-      color: #1f2937;
-      text-align: left;
+      font-size: 9.5pt;
+      line-height: 1.46;
+      color: #1e293b;
     }
 
-    /* Skills */
-    .skills-list {
+    /* Key-Value Aligned Rows (Skills & Credentials) */
+    .kv-list {
       list-style: none;
     }
 
-    .skills-list li {
+    .kv-list li {
       display: grid;
-      grid-template-columns: 136px 1fr;
-      column-gap: 8px;
-      margin-bottom: 3px;
-      font-size: 9.8pt;
+      grid-template-columns: 122px 1fr;
+      column-gap: 10px;
+      align-items: baseline;
+      margin-bottom: 3.5px;
+      font-size: 9.35pt;
+      line-height: 1.38;
     }
 
-    .skills-list li strong {
-      color: #111827;
+    .kv-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .kv-list li .label {
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .kv-list li .value {
+      color: #1e293b;
     }
 
     /* Projects */
     .project-item {
-      margin-bottom: 9px;
+      margin-bottom: 11px;
     }
 
     .project-item:last-child {
@@ -123,37 +141,55 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      flex-wrap: wrap;
-      gap: 6px;
+      gap: 10px;
     }
 
     .project-title {
-      font-size: 10.4pt;
+      font-size: 10pt;
       font-weight: 700;
-      color: #111827;
+      color: #0f172a;
+    }
+
+    .project-subtitle {
+      font-weight: 500;
+      color: #475569;
     }
 
     .project-links {
-      font-size: 9.2pt;
+      font-size: 8.8pt;
       font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .project-links .sep {
+      margin: 0 5px;
     }
 
     .project-stack {
-      font-size: 9.3pt;
+      font-size: 8.75pt;
       font-style: italic;
-      color: #374151;
+      color: #475569;
       margin-top: 1px;
-      margin-bottom: 3px;
+      margin-bottom: 4px;
     }
 
     .bullets {
-      padding-left: 16px;
+      padding-left: 15px;
     }
 
     .bullets li {
-      margin-bottom: 2.5px;
-      font-size: 9.8pt;
-      color: #1f2937;
+      margin-bottom: 3px;
+      font-size: 9.35pt;
+      line-height: 1.4;
+      color: #1e293b;
+    }
+
+    .bullets li:last-child {
+      margin-bottom: 0;
+    }
+
+    .bullets li::marker {
+      color: #0f4c81;
     }
 
     /* Education */
@@ -161,42 +197,48 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 4px;
-      font-size: 9.8pt;
+      gap: 12px;
+      margin-bottom: 5px;
+      font-size: 9.35pt;
+      line-height: 1.38;
     }
 
     .edu-item:last-child {
       margin-bottom: 0;
     }
 
-    .edu-left strong {
-      color: #111827;
+    .edu-degree {
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .edu-school {
+      color: #475569;
     }
 
     .edu-right {
       text-align: right;
       white-space: nowrap;
-      color: #374151;
-      font-size: 9.5pt;
-      margin-left: 12px;
+      font-size: 9pt;
+      color: #475569;
     }
 
-    /* Certifications & Activities */
-    .cert-list {
-      padding-left: 16px;
+    .edu-score {
+      font-weight: 700;
+      color: #0f172a;
     }
 
-    .cert-list li {
-      margin-bottom: 2.5px;
-      font-size: 9.7pt;
-      color: #1f2937;
+    /* Activities dot separator */
+    .dot {
+      margin: 0 6px;
+      color: #94a3b8;
     }
 
     @media screen {
       body {
-        padding: 0.45in 0.5in;
-        margin: 20px auto;
-        box-shadow: 0 2px 14px rgba(0, 0, 0, 0.12);
+        padding: 0.44in 0.5in;
+        margin: 24px auto;
+        box-shadow: 0 4px 20px rgba(15, 23, 42, 0.12);
       }
     }
   </style>
@@ -205,44 +247,40 @@
   <header class="header">
     <h1 class="name">Rishabh Malviya</h1>
     <div class="headline">Full-Stack / MERN Stack Developer</div>
-    <div class="contact-line">
+    <div class="contact-row">
       Bhopal, Madhya Pradesh
       <span class="sep">|</span>
       <a href="tel:+918839133524">+91-8839133524</a>
       <span class="sep">|</span>
       <a href="mailto:rishabhmalviya147@gmail.com">rishabhmalviya147@gmail.com</a>
     </div>
-    <div class="contact-line">
-      Portfolio: <a href="https://portfolio-ebon-eight-19.vercel.app">portfolio-ebon-eight-19.vercel.app</a>
+    <div class="contact-row links">
+      <a href="https://rishabh-malviya.vercel.app">rishabh-malviya.vercel.app</a>
       <span class="sep">|</span>
-      GitHub: <a href="https://github.com/Rishabh-Art-coder">github.com/Rishabh-Art-coder</a>
-    </div>
-    <div class="contact-line">
-      LinkedIn: <a href="https://www.linkedin.com/in/rishabh-malviya-dev">linkedin.com/in/rishabh-malviya-dev</a>
+      <a href="https://github.com/Rishabh-Art-coder">github.com/Rishabh-Art-coder</a>
       <span class="sep">|</span>
-      LeetCode: <a href="https://leetcode.com/u/rishabh_23-1/">leetcode.com/u/rishabh_23-1</a>
+      <a href="https://www.linkedin.com/in/rishabh-malviya-dev">linkedin.com/in/rishabh-malviya-dev</a>
+      <span class="sep">|</span>
+      <a href="https://leetcode.com/u/rishabh_23-1/">leetcode.com/u/rishabh_23-1</a>
     </div>
   </header>
 
   <section class="section">
     <h2 class="section-title">Professional Summary</h2>
     <p class="summary-text">
-      Final-year B.Tech Computer Science student (8.25 CGPA, Class of 2027) building full-stack web applications with the MERN stack
-      (MongoDB, Express.js, React.js, Node.js) and Redux Toolkit. Hands-on experience designing MVC-structured backends, secure
-      RESTful APIs with JWT/OTP authentication and Role-Based Access Control (RBAC), and integrating LLMs via the OpenAI API,
-      backed by strong fundamentals in Java, Data Structures &amp; Algorithms, OOP, DBMS, and SQL.
+      Final-year B.Tech CSE student (8.25 CGPA) with hands-on experience building end-to-end MERN applications focused on clean architecture, secure authentication, and practical AI integration. Skilled in RESTful API design, database modeling, and analytical problem-solving, with strong ownership from concept to live deployment. Highly adaptable with proven <span style="white-space: nowrap;">team-leading</span> and communication skills, looking to contribute as a Full-Stack or Software Developer in a collaborative engineering team.
     </p>
   </section>
 
   <section class="section">
     <h2 class="section-title">Technical Skills</h2>
-    <ul class="skills-list">
-      <li><strong>Languages:</strong> Java, JavaScript (ES6+), SQL</li>
-      <li><strong>Frontend:</strong> React.js, Redux Toolkit, HTML5, CSS3, Tailwind CSS, EJS</li>
-      <li><strong>Backend &amp; APIs:</strong> Node.js, Express.js, RESTful APIs, MVC Architecture, JWT Authentication, Session Management, OTP Verification, RBAC</li>
-      <li><strong>Database:</strong> MongoDB, Mongoose</li>
-      <li><strong>Tools &amp; Cloud:</strong> Git, GitHub, VS Code, Vercel, Render, OpenAI API</li>
-      <li><strong>CS Fundamentals:</strong> Data Structures &amp; Algorithms (DSA), Object-Oriented Programming (OOP), DBMS</li>
+    <ul class="kv-list">
+      <li><span class="label">Languages</span><span class="value">Java, JavaScript (ES6+), SQL, Python (Basics)</span></li>
+      <li><span class="label">Frontend</span><span class="value">React.js, Redux Toolkit, Tailwind CSS, HTML5, CSS3, Responsive UI</span></li>
+      <li><span class="label">Backend &amp; APIs</span><span class="value">Node.js, Express.js, RESTful APIs, MVC Architecture, Middleware, JWT, Sessions, OTP, RBAC</span></li>
+      <li><span class="label">Database</span><span class="value">MongoDB, Mongoose, PostgreSQL, Schema Design, CRUD Operations</span></li>
+      <li><span class="label">AI &amp; Cloud Tools</span><span class="value">AI Integration (LLM Prompting), Git, GitHub, Version Control, Vercel, Render</span></li>
+      <li><span class="label">Core CS</span><span class="value">Data Structures &amp; Algorithms (DSA), Object-Oriented Programming (OOP), DBMS</span></li>
     </ul>
   </section>
 
@@ -251,37 +289,33 @@
 
     <div class="project-item">
       <div class="project-header">
-        <span class="project-title">Gen-Axis &mdash; Full-Stack E-Commerce Web Application</span>
-        <span class="project-links">
+        <div class="project-title">Gen-Axis <span class="project-subtitle">&mdash; Full-Stack E-Commerce Web Application</span></div>
+        <div class="project-links">
           <a href="https://shopx-bay.vercel.app/">Live Demo</a>
-          &nbsp;|&nbsp;
-          <a href="https://github.com/Rishabh-Art-coder">GitHub</a>
-        </span>
+        </div>
       </div>
-      <div class="project-stack">Tech Stack: React.js, Redux Toolkit, Node.js, Express.js, MongoDB, JWT, OpenAI API</div>
+      <div class="project-stack">React.js, Redux Toolkit, Node.js, Express.js, MongoDB, JWT, AI Integration</div>
       <ul class="bullets">
-        <li>Developed a full-stack MERN e-commerce application supporting product discovery, shopping cart management, and end-to-end user interactions.</li>
-        <li>Designed and integrated RESTful APIs using Node.js and Express.js for product listings, cart operations, and persistent MongoDB data storage.</li>
-        <li>Implemented centralized client-side state management with Redux Toolkit and protected private routes using JWT-based authentication.</li>
-        <li>Integrated LLM-powered product assistance via structured prompt engineering to deliver context-aware recommendations.</li>
+        <li>Engineered a full-stack MERN e-commerce platform enabling product discovery, cart management, and responsive user flows across a component-driven React UI.</li>
+        <li>Developed RESTful APIs with Node.js and Express.js backed by MongoDB to handle catalog retrieval, cart persistence, and authenticated user actions.</li>
+        <li>Centralized application state with Redux Toolkit and enforced protected routing and API access through JWT authentication middleware.</li>
+        <li>Embedded an AI-powered shopping assistant using structured LLM prompting to surface relevant, context-aware product recommendations.</li>
       </ul>
     </div>
 
     <div class="project-item">
       <div class="project-header">
-        <span class="project-title">PrimeStay &mdash; Full-Stack Stay &amp; Host Management Platform</span>
-        <span class="project-links">
+        <div class="project-title">PrimeStay <span class="project-subtitle">&mdash; Full-Stack Stay &amp; Host Management Platform</span></div>
+        <div class="project-links">
           <a href="https://prime-stay-bkqk.vercel.app/">Live Demo</a>
-          &nbsp;|&nbsp;
-          <a href="https://github.com/Rishabh-Art-coder">GitHub</a>
-        </span>
+        </div>
       </div>
-      <div class="project-stack">Tech Stack: Node.js, Express.js, MongoDB, Mongoose, EJS, Tailwind CSS</div>
+      <div class="project-stack">Node.js, Express.js, React.js, PostgreSQL, Tailwind CSS</div>
       <ul class="bullets">
-        <li>Architected a full-stack web platform following strict Model-View-Controller (MVC) separation across routes, controllers, Mongoose models, and EJS views.</li>
-        <li>Engineered RESTful CRUD endpoints and structured MongoDB schemas for property listings, user profiles, and host workflows.</li>
-        <li>Implemented multi-step authentication workflows featuring server-side session management and OTP verification.</li>
-        <li>Integrated Role-Based Access Control (RBAC) middleware to enforce clean permission boundaries between guests and hosts.</li>
+        <li>Architected a full-stack web platform using strict MVC separation across Express.js routes, controllers, PostgreSQL models, and React.js components.</li>
+        <li>Built RESTful CRUD APIs and structured PostgreSQL schemas supporting property listings, user accounts, and relational host management operations.</li>
+        <li>Implemented multi-step authentication combining server-side session handling with OTP verification to safeguard account access.</li>
+        <li>Enforced Role-Based Access Control (RBAC) middleware to isolate guest and host permissions across protected platform routes.</li>
       </ul>
     </div>
   </section>
@@ -289,31 +323,25 @@
   <section class="section">
     <h2 class="section-title">Education</h2>
     <div class="edu-item">
-      <div class="edu-left">
-        <strong>B.Tech in Computer Science Engineering</strong> &mdash; IES University, Bhopal
-      </div>
-      <div class="edu-right">2023 &ndash; 2027 (Expected) | <strong>CGPA: 8.25 / 10.0</strong></div>
+      <div><span class="edu-degree">B.Tech in Computer Science Engineering</span> <span class="edu-school">&mdash; IES University, Bhopal</span></div>
+      <div class="edu-right">2023 &ndash; 2027 (Expected) <span class="sep">|</span> <span class="edu-score">CGPA: 8.25 / 10.0</span></div>
     </div>
     <div class="edu-item">
-      <div class="edu-left">
-        <strong>Higher Secondary (Class XII)</strong> &mdash; Bal Bharti Higher Secondary School
-      </div>
-      <div class="edu-right">2023 | <strong>76%</strong></div>
+      <div><span class="edu-degree">Higher Secondary (Class XII)</span> <span class="edu-school">&mdash; Bal Bharti Higher Secondary School</span></div>
+      <div class="edu-right">2023 <span class="sep">|</span> <span class="edu-score">76%</span></div>
     </div>
     <div class="edu-item">
-      <div class="edu-left">
-        <strong>High School (Class X)</strong> &mdash; Bal Bharti Higher Secondary School
-      </div>
-      <div class="edu-right">2021 | <strong>70%</strong></div>
+      <div><span class="edu-degree">High School (Class X)</span> <span class="edu-school">&mdash; Bal Bharti Higher Secondary School</span></div>
+      <div class="edu-right">2021 <span class="sep">|</span> <span class="edu-score">70%</span></div>
     </div>
   </section>
 
   <section class="section">
     <h2 class="section-title">Certifications &amp; Activities</h2>
-    <ul class="cert-list">
-      <li><strong>Java Certified</strong> &mdash; HackerRank &nbsp;|&nbsp; <strong>Node.js Developer</strong> &mdash; Simplilearn &nbsp;|&nbsp; <strong>React Development</strong> (Course Certification)</li>
-      <li><strong>Gen-AI Camp Certification</strong> &mdash; AlgoUniversity &nbsp;|&nbsp; <strong>Cybersecurity Bootcamp</strong> &mdash; ISEA-MANIT</li>
-      <li><strong>Navkalpana Hackathon</strong> (Participant) &nbsp;|&nbsp; <strong>3-Day SQL Training Workshop</strong></li>
+    <ul class="kv-list">
+      <li><span class="label">Certifications</span><span class="value">Java Certified (HackerRank)<span class="dot">&bull;</span>Node.js Developer (Simplilearn)<span class="dot">&bull;</span>React Development (WsCube Tech)</span></li>
+      <li><span class="label">Bootcamps</span><span class="value">Gen-AI Camp Certification (AlgoUniversity)<span class="dot">&bull;</span>Cybersecurity Bootcamp (ISEA-MANIT)</span></li>
+      <li><span class="label">Activities</span><span class="value">Navkalpana Hackathon (Participant)<span class="dot">&bull;</span>3-Day SQL Training Workshop</span></li>
     </ul>
   </section>
 </body>
