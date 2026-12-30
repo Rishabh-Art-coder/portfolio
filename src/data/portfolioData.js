@@ -146,9 +146,9 @@ export const PROJECTS = [
     title: 'Gen-Axis',
     role: 'Full Stack MERN Developer',
     tagline: 'MERN E-Commerce Platform with Redux Toolkit & AI Product Assistance',
-    liveUrl: 'https://shopx-bay.vercel.app/',
+    liveUrl: 'https://gen-axis-topaz.vercel.app/',
     repoUrl: '', // Paste exact Gen-Axis GitHub repository URL here if you want a direct repo link
-    displayDomain: 'shopx-bay.vercel.app',
+    displayDomain: 'gen-axis-topaz.vercel.app',
     description:
       'Scalable full-stack e-commerce web application built on the MERN stack (MongoDB, Express.js, React.js, Node.js) with centralized Redux Toolkit state management, JWT-protected APIs, and LLM-powered product assistance.',
     highlights: [
